@@ -1027,3 +1027,63 @@ dialog::backdrop {
     transition: none !important;
   }
 }
+
+.questions {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 5%;
+  border-top: 1px solid var(--line);
+  padding: clamp(48px, 6vw, 90px) 0;
+}
+.questions h2 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+}
+.questions details {
+  border-bottom: 1px solid var(--line);
+}
+.questions summary {
+  cursor: pointer;
+  font-weight: 550;
+  padding: 18px 0;
+}
+.questions summary::marker {
+  color: var(--gold);
+}
+.questions p {
+  max-width: 66ch;
+  margin-bottom: 22px;
+}
+.questions a {
+  display: inline-block;
+  margin: 22px 24px 0 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.reach address {
+  font-style: normal;
+  margin-bottom: 12px;
+}
+.translations {
+  display: flex;
+  gap: 20px;
+}
+.translations a:hover,
+.translations a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 760px) {
+  .questions {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .foot {
+    flex-wrap: wrap;
+    gap: 24px 10px;
+  }
+  .translations {
+    order: 1;
+    width: 100%;
+  }
+}
