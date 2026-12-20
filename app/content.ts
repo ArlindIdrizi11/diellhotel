@@ -14,8 +14,23 @@ export const copy = {
     place: "Durrës, Albania",
     title: "Wake up to",
     italic: "the Adriatic",
-    intro:
-      "A beachfront stay in Durrës, with the sea just steps from your room.",
+    intro: "Stay at Diell Hotel on Durrës Beach, just steps from the Adriatic.",
+    language: "Language",
+    planning: "Planning your stay",
+    questions: [
+      [
+        "Which rooms have a balcony facing the sea?",
+        "Choose a sea-view double for a balcony overlooking the Adriatic. Standard doubles have no sea view. Both room types include air conditioning and a private bathroom.",
+      ],
+      [
+        "What does my room include at the beach?",
+        "During beach season, both room types include sunbeds and an umbrella on the hotel’s private beach. Beach drinks cost extra.",
+      ],
+      [
+        "How do I get a price for my dates?",
+        "Select your dates, guests and rooms, then send us the request on WhatsApp. We’ll reply with availability and the total price. Your reservation is complete once the hotel confirms it.",
+      ],
+    ],
     captions: [
       "Sea-view double room",
       "Hotel and terrace",
@@ -81,7 +96,24 @@ export const copy = {
     place: "Durrës, Shqipëri",
     title: "Zgjohu pranë",
     italic: "Adriatikut",
-    intro: "Qëndro në bregdetin e Durrësit, vetëm pak hapa larg detit.",
+    intro:
+      "Qëndro në Diell Hotel në Plazhin e Durrësit, vetëm pak hapa larg detit.",
+    language: "Gjuha",
+    planning: "Para se të rezervosh",
+    questions: [
+      [
+        "Cilat dhoma kanë ballkon me pamje nga deti?",
+        "Dhoma dyshe me pamje nga deti ka ballkon përballë Adriatikut. Dhoma standarde nuk ka pamje nga deti. Të dyja kanë kondicioner dhe banjë private.",
+      ],
+      [
+        "Çfarë përfshihet në çmim për plazhin?",
+        "Gjatë sezonit të plazhit, të dyja llojet e dhomave përfshijnë shezlongë dhe çadër në plazhin privat të hotelit. Pijet paguhen veçmas.",
+      ],
+      [
+        "Si mund ta mësoj çmimin për datat e mia?",
+        "Zgjidh datat, numrin e vizitorëve dhe të dhomave, pastaj na dërgo kërkesën në WhatsApp. Do të të njoftojmë për dhomat e lira dhe çmimin total. Rezervimi bëhet i vlefshëm pasi ta konfirmojë hoteli.",
+      ],
+    ],
     captions: [
       "Dhomë dyshe me pamje nga deti",
       "Hoteli dhe tarraca",
@@ -147,7 +179,24 @@ export const copy = {
     place: "Durazzo, Albania",
     title: "Risvegliati",
     italic: "sull’Adriatico",
-    intro: "Un soggiorno sul lungomare di Durazzo, a pochi passi dal mare.",
+    intro:
+      "Soggiorna al Diell Hotel sulla spiaggia di Durazzo, a pochi passi dal mare.",
+    language: "Lingua",
+    planning: "Prima di prenotare",
+    questions: [
+      [
+        "Quali camere hanno un balcone sul mare?",
+        "Scegli la matrimoniale vista mare per avere un balcone affacciato sull’Adriatico. La matrimoniale standard non ha vista mare. Entrambe hanno aria condizionata e bagno privato.",
+      ],
+      [
+        "Cosa comprende il servizio spiaggia?",
+        "Durante la stagione balneare, entrambe le tipologie di camera includono lettini e ombrellone sulla spiaggia privata dell’hotel. Le bevande sono a pagamento.",
+      ],
+      [
+        "Come posso conoscere il prezzo per le mie date?",
+        "Scegli le date, il numero di ospiti e le camere e inviaci la richiesta su WhatsApp. Ti risponderemo con la disponibilità e il prezzo totale. La prenotazione è valida solo dopo la conferma dell’hotel.",
+      ],
+    ],
     captions: [
       "Matrimoniale vista mare",
       "Hotel e terrazza",

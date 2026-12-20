@@ -20,6 +20,7 @@ import {
   Expand,
 } from "lucide-react";
 import Booking from "./Booking";
+import { paths } from "./urls";
 import { copy, hotel, languages, photos, type Lang } from "./content";
 
 function Brand() {
@@ -51,8 +52,7 @@ function Brand() {
 }
 const links = ["home", "rooms", "experience", "gallery", "contact"];
 const slides = [0, 1, 2, 3];
-export default function Home() {
-  const [lang, setLang] = useState<Lang>("en");
+export default function Home({ lang }: { lang: Lang }) {
   const [menu, setMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("home");
@@ -63,8 +63,6 @@ export default function Home() {
   const viewer = useRef<HTMLDialogElement>(null);
   const t = copy[lang];
   useEffect(() => {
-    const l = localStorage.getItem("diell-language");
-    if (l && Object.hasOwn(languages, l)) setLang(l as Lang);
     function track() {
       setScrolled(window.scrollY > 45);
       const last = links
@@ -92,9 +90,6 @@ export default function Home() {
       window.removeEventListener("keydown", quit);
     };
   }, []);
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
   function show(i: number) {
     setPhoto(i);
     viewer.current?.showModal();
@@ -133,10 +128,13 @@ export default function Home() {
               <ChevronDown size={14} />
               <select
                 value={lang}
-                aria-label="Language"
+                aria-label={t.language}
                 onChange={(e) => {
-                  setLang(e.target.value as Lang);
-                  localStorage.setItem("diell-language", e.target.value);
+                  window.location.assign(
+                    paths[e.target.value as Lang] +
+                      window.location.search +
+                      window.location.hash,
+                  );
                 }}
               >
                 {Object.entries(languages).map(([l, name]) => (
@@ -243,7 +241,11 @@ export default function Home() {
                 </button>
               ))}
             </div>
-            <p>{t.desc[type]}</p>
+            {t.desc.map((text, i) => (
+              <p key={i} hidden={i !== type}>
+                {text}
+              </p>
+            ))}
             <div className="amen">
               {[BedDouble, Snowflake, ShowerHead].map((Icon, i) => (
                 <span key={i}>
@@ -293,6 +295,21 @@ export default function Home() {
             ))}
           </div>
         </section>
+        <section className="wrap questions" id="questions">
+          <h2>{t.planning}</h2>
+          <div>
+            {t.questions.map(([question, answer]) => (
+              <details key={question}>
+                <summary>{question}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+            <a href="#availability">{t.check}</a>
+            <a href={hotel.booking} target="_blank" rel="noreferrer">
+              {t.ota}
+            </a>
+          </div>
+        </section>
       </main>
       <footer id="contact">
         <div className="wrap">
@@ -300,6 +317,7 @@ export default function Home() {
             <div>
               <div className="over">{t.contact}</div>
               <h2>{t.reach}</h2>
+              <address>Diell Hotel · Plazh, {t.place}</address>
               <a target="_blank" rel="noreferrer" href={hotel.map}>
                 <MapPin size={20} /> {t.directions}
               </a>
@@ -322,6 +340,19 @@ export default function Home() {
           </div>
           <div className="foot">
             <Brand />
+            <div className="translations">
+              {Object.entries(languages).map(([code, label]) => (
+                <a
+                  key={code}
+                  href={paths[code as Lang]}
+                  hrefLang={code}
+                  lang={code}
+                  aria-current={code === lang ? "page" : undefined}
+                >
+                  {label}
+                </a>
+              ))}
+            </div>
             <span>© {new Date().getFullYear()} Diell Hotel</span>
           </div>
         </div>
