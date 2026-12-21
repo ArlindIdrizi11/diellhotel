@@ -29,7 +29,7 @@ h3,
 p {
   margin: 0;
 }
-h1,
+.slogan,
 h2,
 h3 {
   font: 400 1em/1.03 var(--serif);
@@ -289,17 +289,18 @@ nav a[aria-current]:after {
 .reach .over {
   color: #ffe3b0;
 }
-h1 {
+.slogan {
   font-size: clamp(5.2rem, 8.4vw, 9.6rem);
   line-height: 0.9;
   margin: 28px 0;
   letter-spacing: -0.045em;
 }
-h1 em {
+.slogan em {
   font-weight: 400;
   letter-spacing: -0.04em;
 }
-.hero p {
+.hero h1 {
+  font-weight: 400;
   font-size: clamp(1.1rem, 1.36vw, 1.35rem);
   max-width: 24em;
   text-wrap: balance;
@@ -862,14 +863,13 @@ dialog::backdrop {
   .heroContent {
     padding: 0 0 60px;
   }
-  h1 {
+  .slogan {
     font-size: clamp(3.65rem, 13.9vw, 5.3rem);
     margin: 21px 0;
   }
-  .hero p {
+  .hero h1 {
     font-size: 1rem;
     max-width: 320px;
-    text-wrap: initial;
   }
   .over {
     font-size: 0.75rem;
@@ -1023,7 +1023,7 @@ dialog::backdrop {
   .brand {
     font-size: 1.23rem;
   }
-  h1 {
+  .slogan {
     font-size: 15vw;
   }
 }

@@ -177,12 +177,12 @@ export default function Home({ lang }: { lang: Lang }) {
           <div className="wrap heroContent">
             <div>
               <div className="over">{t.place}</div>
-              <h1>
+              <p className="slogan">
                 {t.title}
                 <br />
                 <em>{t.italic}</em>
-              </h1>
-              <p>{t.intro}</p>
+              </p>
+              <h1>{t.heading}</h1>
             </div>
             <div className="slides">
               <div className="progress" aria-live="polite">

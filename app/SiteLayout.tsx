@@ -8,21 +8,21 @@ import { alternates, locales, origin, pageUrl } from "./urls";
 
 const search = {
   en: {
-    title: "Diell Hotel | Beachfront Hotel in Durrës, Albania",
+    title: "Diell Hotel Durrës – Official Website | Beachfront Hotel",
     description:
-      "Stay at Diell Hotel on Durrës Beach. Compare standard doubles and sea-view rooms with balconies, explore the private beach and request a quote on WhatsApp.",
+      "Enjoy a beachfront stay at Diell Hotel in Durrës, Albania. Private beach, sea-view rooms, breakfast, sunbeds and umbrellas. Contact us to book directly.",
     locale: "en_GB",
   },
   sq: {
-    title: "Diell Hotel | Hotel buzë detit në Durrës",
+    title: "Diell Hotel Durrës – Faqja zyrtare | Hotel buzë detit",
     description:
-      "Zgjidh një dhomë dyshe standarde ose me ballkon e pamje nga deti në Diell Hotel në Durrës. Shijo plazhin privat dhe kërko ofertë në WhatsApp.",
+      "Rezervo direkt në Diell Hotel në Durrës. Zgjidh një dhomë me pamje nga deti dhe shijo mëngjesin bufe e plazhin privat me shezlongë dhe çadër gjatë sezonit.",
     locale: "sq_AL",
   },
   it: {
-    title: "Diell Hotel | Hotel sul mare a Durazzo, Albania",
+    title: "Diell Hotel Durazzo – Sito ufficiale | Hotel sul mare",
     description:
-      "Scopri Diell Hotel a Durazzo, con spiaggia privata e camere matrimoniali standard o con balcone vista mare. Richiedi un preventivo su WhatsApp.",
+      "Prenota direttamente al Diell Hotel di Durazzo, in Albania. Camere vista mare, colazione a buffet e spiaggia privata con lettini e ombrellone in stagione.",
     locale: "it_IT",
   },
 };
@@ -99,6 +99,7 @@ function structuredData(lang: Lang) {
         "@type": "Hotel",
         "@id": hotelId,
         name: "Diell Hotel",
+        alternateName: "Hotel Diell",
         url: pageUrl("en"),
         description,
         image: photos.map((photo) => origin + "/" + photo + ".webp"),
