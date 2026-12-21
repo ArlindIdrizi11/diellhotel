@@ -20,6 +20,7 @@ import {
   Expand,
 } from "lucide-react";
 import Booking from "./Booking";
+import Reviews from "./Reviews";
 import { paths } from "./urls";
 import { copy, hotel, languages, photos, type Lang } from "./content";
 
@@ -299,6 +300,7 @@ export default function Home({ lang }: { lang: Lang }) {
             ))}
           </div>
         </section>
+        <Reviews lang={lang} />
         <section className="wrap questions" id="questions">
           <h2>{t.planning}</h2>
           <div>

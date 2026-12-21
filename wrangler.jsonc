@@ -1,0 +1,10 @@
+{
+  "name": "diellhotel",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-19",
+  "assets": { "directory": "./out", "binding": "ASSETS" },
+  "durable_objects": {
+    "bindings": [{ "name": "REVIEW_BUDGET", "class_name": "ReviewBudget" }]
+  },
+  "migrations": [{ "tag": "reviews-v1", "new_sqlite_classes": ["ReviewBudget"] }]
+}
