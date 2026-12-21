@@ -1,6 +1,7 @@
 {
   "name": "diellhotel",
   "main": "worker/index.js",
+  "vars": { "GOOGLE_PLACE_ID": "ChIJfXPqE9nbTxMR_SESHlwBTj8" },
   "compatibility_date": "2026-12-19",
   "assets": { "directory": "./out", "binding": "ASSETS" },
   "durable_objects": {

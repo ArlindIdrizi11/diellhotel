@@ -25,9 +25,9 @@ After deploying, check all three URLs in Google Search Console, submit https://d
 
 ## Google Maps reviews
 
-Cloudflare Workers serves the Next.js export and a same-origin GET endpoint at `/api/reviews?lang=en` (also sq and it). Set the following in the production Worker under Settings → Variables and Secrets:
+Cloudflare Workers serves the Next.js export and a same-origin GET endpoint at `/api/reviews?lang=en` (also sq and it). The public place identifier is deployed with the project. Set only the API key in the production Worker under Settings → Variables and Secrets:
 
-- `GOOGLE_PLACE_ID` — Google's Place ID for Diell Hotel, Durrës. Confirm the listing and hotel phone before connecting.
+- `GOOGLE_PLACE_ID` — Google's Place ID for Diell Hotel, Durrës. Configured in wrangler.jsonc from Google’s Place ID Finder for Rruga Porta e Detit.
 - `GOOGLE_PLACES_API_KEY` — a **Secret** restricted to Places API (New) on a billing-enabled Google Cloud project. Never put it in a public variable, frontend bundle or Git. Set quota alerts and check applicable billing terms.
 
 Only the production host requests reviews. Without either setting, on failure, or at quota, the review section stays hidden. The review budget stores a counter and timestamp only. It reserves at most 900 Google calls per UTC month and one every five seconds across languages. This is a site limit, not a guarantee about account-wide Google charges. Test with `node --test worker/reviews.test.mjs`. After activation check that the public endpoint returns the hotel's own reviews and total rating, and that API credentials never appear in responses.
