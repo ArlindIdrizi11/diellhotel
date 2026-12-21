@@ -52,6 +52,8 @@ function Brand() {
 }
 const links = ["home", "rooms", "experience", "gallery", "contact"];
 const slides = [0, 1, 2, 3];
+const roomPhotos = [photos.indexOf("room"), photos.indexOf("standard-double")];
+const gallery = [1, 0, 5, 6, 2, 3, 4];
 export default function Home({ lang }: { lang: Lang }) {
   const [menu, setMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -95,13 +97,13 @@ export default function Home({ lang }: { lang: Lang }) {
     viewer.current?.showModal();
   }
   function cycle(n: number) {
-    setPhoto((p) => (p + n + photos.length) % photos.length);
+    setPhoto((p) => gallery[(gallery.indexOf(p) + n + gallery.length) % gallery.length]);
   }
   function reserve(room = -1) {
     setMenu(false);
     setLaunch({ room });
   }
-  const roomPhoto = type ? 4 : 0;
+  const roomPhoto = roomPhotos[type];
   return (
     <>
       <header className={scrolled || menu ? "dark" : ""}>
@@ -219,6 +221,7 @@ export default function Home({ lang }: { lang: Lang }) {
           <button className="photo" onClick={() => show(roomPhoto)}>
             <img
               loading="lazy"
+              className={photos[roomPhoto]}
               src={"/" + photos[roomPhoto] + ".webp"}
               alt={t.captions[roomPhoto]}
             />
@@ -281,10 +284,11 @@ export default function Home({ lang }: { lang: Lang }) {
           <div className="over">{t.nav[3]}</div>
           <h2>{t.gallery}</h2>
           <div className="grid">
-            {[1, 0, 3, 2, 4].map((p) => (
+            {gallery.map((p) => (
               <button key={p} onClick={() => show(p)} className="photo">
                 <img
                   loading="lazy"
+                  className={photos[p]}
                   src={"/" + photos[p] + ".webp"}
                   alt={t.captions[p]}
                 />

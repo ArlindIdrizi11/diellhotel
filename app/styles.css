@@ -448,6 +448,12 @@ h1 em {
   object-fit: cover;
   transition: transform 0.5s;
 }
+.photo img.standard-double {
+  object-position: 50% 82%;
+}
+.photo img.beach-view {
+  object-position: 50% 70%;
+}
 .photo:hover img {
   transform: scale(1.035);
 }
@@ -499,8 +505,8 @@ article p,
 }
 .grid {
   display: grid;
-  grid-template-columns: 1.1fr 1fr 1fr;
-  grid-template-rows: repeat(2, clamp(220px, 20vw, 320px));
+  grid-template-columns: 1.25fr repeat(3, 1fr);
+  grid-template-rows: repeat(2, clamp(210px, 18vw, 285px));
   gap: 15px;
 }
 .grid .photo:first-child {
@@ -805,7 +811,7 @@ dialog::backdrop {
   }
   .grid {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(3, 32vw);
+    grid-template-rows: repeat(4, 32vw);
   }
   .grid .photo:first-child {
     grid-row: auto;
@@ -963,7 +969,7 @@ dialog::backdrop {
   }
   .grid {
     gap: 8px;
-    grid-template-rows: repeat(3, 46vw);
+    grid-template-rows: repeat(4, 46vw);
   }
   .feature .photo {
     min-height: 285px;

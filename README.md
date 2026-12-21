@@ -11,7 +11,7 @@ Open http://localhost:3000. Run `npm run build` to generate the production site 
 
 ## Changes before public launch
 
-- Confirm the room descriptions, parking arrangements, beach season and meal plans. Review the five AI-retouched photographs against the property. Replace the bathroom image on the standard room tab with a standard bedroom photo when available.
+- Confirm the room descriptions, parking arrangements, beach season and meal plans. Review the hotel photographs against the property.
 - Update contact links, room descriptions and translations in `app/content.ts`. Phone and WhatsApp are independent values. Keep both up to date.
 - The calendar uses the current date in Albania. WhatsApp opens an editable request that guests send themselves. Booking.com gets dates and party details. Room preference goes only to WhatsApp. Check availability with the hotel or Booking.com before promising any reservation.
 - The site has no inventory feed, payment handling, customer database or automatic reservation confirmation. Each language has its own URL at /, /sq or /it.

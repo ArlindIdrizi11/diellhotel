@@ -4,7 +4,15 @@ export const hotel = {
   booking: "https://www.booking.com/hotel/al/diell-durres.html",
   map: "https://www.google.com/maps/search/?api=1&query=Diell+Hotel+Durr%C3%ABs+Albania",
 };
-export const photos = ["room", "facade", "breakfast", "window", "shower"];
+export const photos = [
+  "room",
+  "facade",
+  "breakfast",
+  "window",
+  "shower",
+  "standard-double",
+  "beach-view",
+];
 export const languages = { en: "English", sq: "Shqip", it: "Italiano" };
 export type Lang = keyof typeof languages;
 export const copy = {
@@ -37,6 +45,8 @@ export const copy = {
       "Breakfast buffet",
       "Bathroom with sea view",
       "Walk-in shower",
+      "Standard double room",
+      "View over Durrës Beach and the Adriatic",
     ],
     benefits: [
       "Private beach",
@@ -120,6 +130,8 @@ export const copy = {
       "Mëngjesi bufe",
       "Banjë me pamje nga deti",
       "Dushi",
+      "Dhomë dyshe standarde",
+      "Pamje nga plazhi i Durrësit dhe Adriatiku",
     ],
     benefits: [
       "Plazh privat",
@@ -203,6 +215,8 @@ export const copy = {
       "Colazione a buffet",
       "Bagno vista mare",
       "Doccia",
+      "Camera matrimoniale standard",
+      "Vista sulla spiaggia di Durazzo e sul mare Adriatico",
     ],
     benefits: [
       "Spiaggia privata",
